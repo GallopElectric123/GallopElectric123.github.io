@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "title": ""
+  },
+  "brand": {
+    "user": "user",
+    "host": "host"
+  },
+  "lang": {
+    "switch": "Switch language"
+  },
+  "nav": {
+    "projects": "Projects",
+    "articles": "Articles",
+    "timeline": "Timeline",
+    "skills": "Stack"
+  },
+  "intro": {
+    "avatarAlt": "Avatar",
+    "contactLabel": "Contact",
+    "title": "",
+    "desc": ""
+  },
+  "projects": {
+    "title": "Projects",
+    "imgAlt": "Project cover"
+  },
+  "articles": {
+    "title": "Articles",
+    "read": "Read",
+    "source": "Source"
+  },
+  "timeline": {
+    "title": "Timeline"
+  },
+  "skills": {
+    "title": "Stack"
+  },
+  "post": {
+    "back": "Back to articles",
+    "notFound": "Article not found",
+    "noBody": "The article body has not been added yet"
+  },
+  "footer": {
+    "copyright": ""
+  }
+}

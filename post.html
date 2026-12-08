@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="">
+  <title data-i18n="meta.title">Blog</title>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22><rect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%230078d4%22/></svg>">
+
+  <script>
+    try {
+      const saved = localStorage.getItem('theme');
+      if (saved === 'dark' || saved === 'light') {
+        document.documentElement.setAttribute('data-theme', saved);
+      }
+    } catch (err) {
+      /* localStorage 不可用时使用默认浅色 */
+    }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <noscript>
+    <p class="noscript-note">This site renders its content with JavaScript. Please enable JavaScript to view it.</p>
+  </noscript>
+
+  <nav>
+    <div class="container nav-container">
+      <a href="index.html" class="logo" aria-label="Home">
+        <span class="logo-terminal" aria-hidden="true">
+          <span class="terminal-user" data-i18n="brand.user">user</span>
+          <span class="terminal-at">@</span>
+          <span class="terminal-host" data-i18n="brand.host">host</span>
+          <span class="terminal-path">:~</span>
+          <span class="terminal-symbol">$</span>
+          <span class="terminal-cursor"></span>
+        </span>
+      </a>
+
+      <div class="nav-actions">
+        <div class="nav-links">
+          <a href="index.html#projects" data-i18n="nav.projects">Projects</a>
+          <a href="index.html#articles" data-i18n="nav.articles">Articles</a>
+          <a href="index.html#timeline" data-i18n="nav.timeline">Timeline</a>
+          <a href="index.html#skills" data-i18n="nav.skills">Stack</a>
+        </div>
+
+        <div class="nav-controls">
+          <button class="control-btn lang-toggle" type="button" aria-label="Switch language">EN</button>
+          <button class="control-btn theme-toggle" type="button" aria-label="Toggle theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="post-page">
+    <div class="container">
+      <div class="post-shell">
+        <a class="post-back" href="index.html#articles">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5"></path>
+            <path d="m12 19-7-7 7-7"></path>
+          </svg>
+          <span data-i18n="post.back">Back to articles</span>
+        </a>
+
+        <article data-post hidden>
+          <header class="post-header">
+            <h1 data-post-title></h1>
+            <div class="post-meta" data-post-meta></div>
+          </header>
+
+          <hr class="post-divider">
+
+          <div class="post-content" data-post-body></div>
+        </article>
+
+        <p class="post-notice" data-post-notice hidden></p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <span data-i18n="footer.copyright" data-hide-when-empty></span>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/markdown.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/post.js"></script>
+</body>
+</html>

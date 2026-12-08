@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "title": ""
+  },
+  "brand": {
+    "user": "user",
+    "host": "host"
+  },
+  "lang": {
+    "switch": "切换语言"
+  },
+  "nav": {
+    "projects": "项目",
+    "articles": "文章",
+    "timeline": "时间轴",
+    "skills": "技术栈"
+  },
+  "intro": {
+    "avatarAlt": "头像",
+    "contactLabel": "联系方式",
+    "title": "",
+    "desc": ""
+  },
+  "projects": {
+    "title": "项目",
+    "imgAlt": "项目封面"
+  },
+  "articles": {
+    "title": "文章",
+    "read": "阅读",
+    "source": "原文"
+  },
+  "timeline": {
+    "title": "时间轴"
+  },
+  "skills": {
+    "title": "技术栈"
+  },
+  "post": {
+    "back": "返回文章列表",
+    "notFound": "文章不存在或未登记",
+    "noBody": "正文尚未补充"
+  },
+  "footer": {
+    "copyright": ""
+  }
+}

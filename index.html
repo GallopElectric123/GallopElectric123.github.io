@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="">
+  <title data-i18n="meta.title">Blog</title>
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22><rect width=%2216%22 height=%2216%22 rx=%223%22 fill=%22%230078d4%22/></svg>">
+
+  <!-- 首屏前恢复主题，避免闪白 -->
+  <script>
+    try {
+      const saved = localStorage.getItem('theme');
+      if (saved === 'dark' || saved === 'light') {
+        document.documentElement.setAttribute('data-theme', saved);
+      }
+    } catch (err) {
+      /* localStorage 不可用时使用默认浅色 */
+    }
+  </script>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <noscript>
+    <p class="noscript-note">This site renders its content with JavaScript. Please enable JavaScript to view it.</p>
+  </noscript>
+
+  <nav>
+    <div class="container nav-container">
+      <a href="index.html" class="logo" aria-label="Home">
+        <span class="logo-terminal" aria-hidden="true">
+          <span class="terminal-user" data-i18n="brand.user">user</span>
+          <span class="terminal-at">@</span>
+          <span class="terminal-host" data-i18n="brand.host">host</span>
+          <span class="terminal-path">:~</span>
+          <span class="terminal-symbol">$</span>
+          <span class="terminal-cursor"></span>
+        </span>
+      </a>
+
+      <div class="nav-actions">
+        <div class="nav-links">
+          <a href="#projects" data-i18n="nav.projects">Projects</a>
+          <a href="#articles" data-i18n="nav.articles">Articles</a>
+          <a href="#timeline" data-i18n="nav.timeline">Timeline</a>
+          <a href="#skills" data-i18n="nav.skills">Stack</a>
+        </div>
+
+        <div class="nav-controls">
+          <button class="control-btn lang-toggle" type="button" aria-label="Switch language">EN</button>
+          <button class="control-btn theme-toggle" type="button" aria-label="Toggle theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section id="intro" class="intro">
+    <div class="bg-decoration" aria-hidden="true"></div>
+    <div class="container flex-center column">
+      <!-- 头像：把图片放进 assets/images/，填好 src 后删除 hidden -->
+      <div class="avatar-container" hidden>
+        <img class="avatar" src="" alt="" data-i18n-aria="intro.avatarAlt">
+      </div>
+
+      <h1 class="gradient-text" data-i18n="intro.title" data-hide-when-empty></h1>
+      <p class="subtitle" data-i18n="intro.desc" data-hide-when-empty></p>
+
+      <div class="intro-contact-links" data-i18n-aria="intro.contactLabel" aria-label="Contact links"></div>
+    </div>
+  </section>
+
+  <section id="projects" class="section-padding">
+    <div class="container">
+      <h2 class="section-title" data-i18n="projects.title">Projects</h2>
+      <!-- 由 assets/js/main.js 的 PROJECTS 数组渲染 -->
+      <div class="projects-grid"></div>
+    </div>
+  </section>
+
+  <section id="articles" class="section-padding">
+    <div class="container">
+      <h2 class="section-title" data-i18n="articles.title">Articles</h2>
+      <!-- 由 posts/index.json 渲染；站内文章指向 post.html?slug=... -->
+      <div class="documents-grid"></div>
+    </div>
+  </section>
+
+  <section id="timeline" class="section-padding">
+    <div class="container">
+      <h2 class="section-title" data-i18n="timeline.title">Timeline</h2>
+      <!-- 由 assets/js/main.js 的 TIMELINE_EVENTS 数组渲染 -->
+      <div class="timeline-container"></div>
+    </div>
+  </section>
+
+  <section id="skills" class="section-padding">
+    <div class="container">
+      <h2 class="section-title" data-i18n="skills.title">Stack</h2>
+      <!-- 由 assets/js/main.js 的 TECH_STACK 数组渲染 -->
+      <div class="skills-wrapper"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <span data-i18n="footer.copyright" data-hide-when-empty></span>
+    </div>
+  </footer>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
