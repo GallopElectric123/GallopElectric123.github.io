@@ -53,7 +53,8 @@ python -m http.server 8000
 | `projects.title` 等 | 各区块标题 |
 | `footer.copyright` | 页脚版权；留空则隐藏文字 |
 
-首屏头像：把图片放进 `assets/images/`，修改 `index.html` 中 `.avatar-container` 的 `hidden` 属性与 `<img>` 的 `src`。
+首屏头像：当前不使用头像（容器已移除）。如需启用，在 `index.html` 的 `.intro` 容器中加回
+`<div class="avatar-container"><img class="avatar" src="assets/images/avatar.jpg" alt=""></div>`。
 
 ### 2. 项目 → `assets/js/main.js` 的 `PROJECTS`
 
@@ -62,6 +63,7 @@ const PROJECTS = [
   {
     img: 'assets/images/your-cover.png', // 可省略，省略则为纯文字卡片
     imageFit: 'cover',                   // 省略时图片按 contain 完整显示
+    gallery: ['assets/images/shot-1.jpg'], // 可省略；封面下方的小图，点击新标签页看原图
     titleKey: 'projects.item1.title',    // 文案键，写到 lang/*.json
     descKey: 'projects.item1.desc',
     tags: ['Tag A', 'Tag B'],

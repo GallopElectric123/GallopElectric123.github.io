@@ -12,16 +12,113 @@
   // ===== 数据区：按需填写 =====
 
   /** 项目：{ img?, imageFit?: 'cover', titleKey, descKey, tags: string[], links: [{ href, labelKey?, label?, icon? }] } */
-  const PROJECTS = [];
+  const PROJECTS = [
+    {
+      img: 'assets/images/rewriting-dongpo-cover.jpg',
+      gallery: ['assets/images/rewriting-dongpo-stats.jpg'],
+      titleKey: 'projects.dongpo.title',
+      descKey: 'projects.dongpo.desc',
+      tags: ['AI-Assisted Development', 'TapTapMaker', 'Codex', 'Game Design'],
+      links: [
+        {
+          href: 'https://www.taptap.cn/app/914085?utm_medium=&utm_source=copy&share_id=&os=pc',
+          labelKey: 'projects.links.taptap',
+          icon: 'globe',
+        },
+      ],
+    },
+    {
+      img: 'assets/images/twilightomb-cover.jpg',
+      imageFit: 'cover',
+      gallery: ['assets/images/twilightomb-jam.jpg', 'assets/images/twilightomb-gameplay.jpg'],
+      titleKey: 'projects.twilightomb.title',
+      descKey: 'projects.twilightomb.desc',
+      tags: ['Godot', 'C#', 'DSHarness', 'Codex', 'GameJam'],
+      links: [
+        { href: 'https://github.com/Bipilian/GameJam', labelKey: 'projects.links.code', icon: 'github' },
+      ],
+    },
+    {
+      titleKey: 'projects.canglong.title',
+      descKey: 'projects.canglong.desc',
+      tags: ['Game Design', 'PvE', 'PC Game', 'Level Design', 'Narrative Design'],
+      links: [],
+    },
+    {
+      titleKey: 'projects.yuanassist.title',
+      descKey: 'projects.yuanassist.desc',
+      tags: ['Android', 'Product'],
+      links: [],
+    },
+    {
+      titleKey: 'projects.team.title',
+      descKey: 'projects.team.desc',
+      tags: ['Game Design'],
+      links: [],
+    },
+  ];
 
   /** 时间轴：lang 文案键，如 'timeline.event1'，展示顺序即数组顺序 */
-  const TIMELINE_EVENTS = [];
+  const TIMELINE_EVENTS = [
+    'timeline.event1',
+    'timeline.event2',
+    'timeline.event3',
+    'timeline.event4',
+    'timeline.event5',
+    'timeline.event6',
+    'timeline.event7',
+    'timeline.event8',
+    'timeline.event9',
+  ];
 
   /** 技术栈：{ categoryKey, items: [{ name, icon? }] } */
-  const TECH_STACK = [];
+  const TECH_STACK = [
+    {
+      categoryKey: 'skills.gameDev',
+      items: [
+        { name: 'Godot', icon: 'code' },
+        { name: 'C#', icon: 'code' },
+        { name: 'TapTapMaker', icon: 'code' },
+      ],
+    },
+    {
+      categoryKey: 'skills.aiTools',
+      items: [
+        { name: 'Codex', icon: 'code' },
+        { name: 'ChatGPT', icon: 'code' },
+        { name: 'Claude Code', icon: 'code' },
+        { name: 'Gemini', icon: 'code' },
+        { name: 'Kimi', icon: 'code' },
+        { name: 'DSHarness', icon: 'code' },
+        { name: 'AI-Assisted Development', icon: 'code' },
+      ],
+    },
+    {
+      categoryKey: 'skills.engineering',
+      items: [
+        { name: 'Python', icon: 'code' },
+        { name: 'Full-stack Development', icon: 'code' },
+        { name: 'AI-Native Full-stack', icon: 'code' },
+      ],
+    },
+    {
+      categoryKey: 'skills.design',
+      items: [
+        { name: 'Figma', icon: 'doc' },
+        { name: 'Game Design', icon: 'doc' },
+        { name: 'Level Design', icon: 'doc' },
+        { name: 'System Design', icon: 'doc' },
+        { name: 'Product Planning', icon: 'doc' },
+        { name: 'Prototyping', icon: 'doc' },
+      ],
+    },
+  ];
 
   /** 联系方式：{ icon?, labelKey, href } */
-  const CONTACT_LINKS = [];
+  const CONTACT_LINKS = [
+    { href: 'mailto:3153327430@qq.com', labelKey: 'contact.email', icon: 'mail' },
+    { href: 'https://github.com/GallopElectric123', labelKey: 'contact.github', icon: 'github' },
+  ];
 
   const POSTS_MANIFEST = 'posts/index.json';
 
@@ -119,6 +216,24 @@
         card.appendChild(wrapper);
       } else {
         card.classList.add('project-card--text-only');
+      }
+
+      if (Array.isArray(project.gallery) && project.gallery.length) {
+        const strip = create('div', 'project-gallery');
+        project.gallery.forEach((src, index) => {
+          if (!src) return;
+          const link = create('a', 'project-gallery-item');
+          link.href = src;
+          link.target = '_blank';
+          link.rel = 'noopener noreferrer';
+          const thumb = create('img');
+          thumb.src = src;
+          thumb.alt = `${t(project.titleKey)} ${index + 1}`;
+          thumb.loading = 'lazy';
+          link.appendChild(thumb);
+          strip.appendChild(link);
+        });
+        if (strip.childElementCount) card.appendChild(strip);
       }
 
       const info = create('div', 'project-info');

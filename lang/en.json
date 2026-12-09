@@ -1,10 +1,10 @@
 {
   "meta": {
-    "title": ""
+    "title": "Ruxin Mo's Blog"
   },
   "brand": {
-    "user": "user",
-    "host": "host"
+    "user": "mrx",
+    "host": "blog"
   },
   "lang": {
     "switch": "Switch language"
@@ -16,14 +16,38 @@
     "skills": "Stack"
   },
   "intro": {
-    "avatarAlt": "Avatar",
+    "avatarAlt": "Portrait of Ruxin Mo",
     "contactLabel": "Contact",
-    "title": "",
-    "desc": ""
+    "title": "Hi, I'm Ruxin Mo.",
+    "desc": "A game development enthusiast and undergraduate student at Huazhong University of Science and Technology. Currently focused on indie game development, exploring game systems and level design, and practicing AI-Native full-stack development. Interested in the application of AI technologies in product design and software engineering."
   },
   "projects": {
     "title": "Projects",
-    "imgAlt": "Project cover"
+    "imgAlt": "Project cover",
+    "links": {
+      "code": "Code",
+      "taptap": "TapTap page"
+    },
+    "dongpo": {
+      "title": "Rewriting Dongpo",
+      "desc": "A narrative interactive game set in an alternate Northern Song, built around the idea of rewriting Su Shi's life. Players roll dice to move across a 40-tile \"Nine-Bend Corridor\" board and make choices at pivotal moments: four chapters, 36 events, and 114 choices drawn from historical records, chronicles, and literary works. Seven attributes—literary reputation, political career, public support, relationships, state of mind, health, and wealth—shape the story and lead to 13 endings. Independently handled design, programming, and project delivery."
+    },
+    "twilightomb": {
+      "title": "Twilightomb",
+      "desc": "A 2D side-scrolling action game built around switching between the living world and the underworld. Players are ferrymen who separate soul from body to fight spirits in the underworld and perform QTE-based rituals to guide them onward; collecting every soul and lifting the curse is the only way to recover a friend taken by the Sundown Rift. Served as team leader, core designer, and project manager. Selected as one of 15 finalists from 48 teams and won the Best Newcomer and Most Popular awards."
+    },
+    "canglong": {
+      "title": "The Log of Canglong Island",
+      "desc": "A chibi-style 2D game with a sticker and hand-drawn picture-book look, played from a slightly top-down view with keyboard and mouse on PC; a real-time, room-based PvE extraction shooter RPG. Two loops drive it: combat progression—defeat monsters for upgrade materials and switch characters to fight more efficiently—and narrative exploration, where players travel as a dragon expedition team, following key clues and journal entries to unlock stages and advance the main story. Joined as a game designer on 2026-10-21."
+    },
+    "yuanassist": {
+      "title": "YuanAssist",
+      "desc": "An Android-native product for gamers, spanning game automation, visual recognition, guide and script communities, player data and saves, YuanHub connectivity, and reference lookups. Joined on 2026-12-07, with plans to work on user feedback and product requirements."
+    },
+    "team": {
+      "title": "HUST Lianchuang Game Group & Bingyan Workshop",
+      "desc": "Core member of the Game Group at HUST Lianchuang and the game group at Bingyan Workshop. Takes part in running and organizing team activities, and has joined school-enterprise cooperation events—connecting local industry resources and organizing student visits to game companies in Wuhan."
+    }
   },
   "articles": {
     "title": "Articles",
@@ -31,10 +55,63 @@
     "source": "Source"
   },
   "timeline": {
-    "title": "Timeline"
+    "title": "Timeline",
+    "event1": {
+      "date": "2026-08-21 — 2026-09-06",
+      "title": "Rewriting Dongpo — Development and Release",
+      "desc": "Independently handled game design, programming, and delivery for Rewriting Dongpo, combining dice-based board movement with narrative choices; the game was completed and released on TapTap."
+    },
+    "event2": {
+      "date": "2026-09",
+      "title": "Enrolled at Huazhong University of Science and Technology",
+      "desc": "Began undergraduate studies at the School of Sociology, Huazhong University of Science and Technology."
+    },
+    "event3": {
+      "date": "2026-09-28",
+      "title": "Joined the Game Group of HUST Lianchuang",
+      "desc": "Joined the university's game development team and began participating in game design practice."
+    },
+    "event4": {
+      "date": "2026-10-03 — 2026-10-05",
+      "title": "Mobius Game Development Bootcamp",
+      "desc": "Attended the Mobius game development bootcamp, with Twilightomb as the final project."
+    },
+    "event5": {
+      "date": "2026-10-05 — 2026-10-07",
+      "title": "Mobius 48-Hour Game Development Challenge",
+      "desc": "Served as team leader, core designer, and project manager for Twilightomb; the team completed the 48-hour challenge and won the Best Newcomer and Most Popular awards."
+    },
+    "event6": {
+      "date": "2026-10-12",
+      "title": "Joined HUST Bingyan Workshop's Game Group",
+      "desc": "Joined the game development group at Bingyan Workshop to take part in further game development and design practice."
+    },
+    "event7": {
+      "date": "2026-10-21",
+      "title": "Joined The Log of Canglong Island",
+      "desc": "Joined the in-development real-time, room-based PvE extraction shooter RPG as a game designer."
+    },
+    "event8": {
+      "date": "2026-10-27 — 2026-11-29",
+      "title": "Photon Studio Guanghe University Co-Creation Camp — Cohort 2",
+      "desc": "Joined Project Group 2 as a member of the second Guanghe University Co-Creation Camp cohort, producing an AI gaming trend analysis, an AI-assisted newcomer training design proposal, and a playable prototype."
+    },
+    "event9": {
+      "date": "2026-12-07 — Present",
+      "title": "Joined YuanAssist",
+      "desc": "Joined an Android-native product project for gamers, with plans to contribute to user feedback and product requirements."
+    }
   },
   "skills": {
-    "title": "Stack"
+    "title": "Stack",
+    "gameDev": "Game Development",
+    "aiTools": "AI & Dev Tools",
+    "engineering": "Programming & Prototyping",
+    "design": "Product & Design"
+  },
+  "contact": {
+    "email": "Email",
+    "github": "GitHub"
   },
   "post": {
     "back": "Back to articles",
@@ -42,6 +119,6 @@
     "noBody": "The article body has not been added yet"
   },
   "footer": {
-    "copyright": ""
+    "copyright": "© 2026 Ruxin Mo"
   }
 }
